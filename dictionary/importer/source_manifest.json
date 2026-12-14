@@ -1,0 +1,10 @@
+{
+  "archive_sha512": "25aed0f1d7de68919aa9da1ba92d67f566ae4ea81660f42071c81fc21e56d4b210d61df379315678648c45ca7e52c4a0ba2eec009fbaab7c72e7472489e1fc4c",
+  "download_url": "https://download.freedict.org/dictionaries/eng-zho/2025.11.23/freedict-eng-zho-2025.11.23.src.tar.xz",
+  "edition": "2025.11.23",
+  "license_name": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+  "name": "FreeDict English-Chinese dictionary",
+  "source_entry_count": 26660,
+  "tei_sha256": "76e15cbc8497b479ebd3834259d52366f051e16eca44c3b50fced7a78f191fb3"
+}
